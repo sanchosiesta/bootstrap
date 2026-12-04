@@ -1,0 +1,121 @@
+# ==============================================================================
+# Alacritty Configuration (~/.config/alacritty/alacritty.toml)
+# ==============================================================================
+
+# 1. General Settings
+[general]
+live_config_reload = true          # Automatically apply changes when this file is saved
+
+# 2. Window Appearance & Behavior
+[window]
+padding = { x = 10, y = 10 }       # Internal margin (in pixels) around terminal text
+opacity = 1.0                     # Background opacity (0.0 = transparent, 1.0 = opaque)
+dynamic_title = true               # Update window title to match running command/directory
+decorations = "Full"               # Window borders ("Full" or "None" for tiling WMs)
+
+# 3. Scrollback & Mouse Wheel
+[scrolling]
+history = 10000                    # Maximum lines kept in scrollback buffer
+multiplier = 3                     # Number of lines scrolled per mouse wheel tick
+
+# 4. Font Configuration
+# Run `fc-list : family` in your terminal to verify installed font names
+[font]
+size = 14.0
+
+[font.normal]
+family = "JuliaMonoSiesta"
+style = "Regular"
+
+[font.bold]
+family = "JuliaMonoSiesta"
+style = "SemiBold"
+
+[font.italic]
+family = "JuliaMono"
+style = "Italic"
+
+# 5. Cursor Appearance
+[cursor]
+style = { shape = "Beam", blinking = "On" }          # Options: "Block", "Underline", "Beam"
+vi_mode_style = { shape = "Block", blinking = "Off" } # Distinct cursor when Vi mode is active
+
+# 6. Mouse & Text Selection
+[mouse]
+hide_when_typing = true            # Hide mouse pointer while typing
+
+[selection]
+save_to_clipboard = true           # Automatically copy text to system clipboard upon selection
+
+# 7. Keyboard Shortcuts (Linux Alt Workflow)
+# Copy, paste, and window management
+[[keyboard.bindings]]
+key = "C"
+mods = "Alt"
+action = "Copy"
+
+[[keyboard.bindings]]
+key = "V"
+mods = "Alt"
+action = "Paste"
+
+[[keyboard.bindings]]
+key = "N"
+mods = "Alt"
+action = "CreateNewWindow"         # Opens a new window in the current working directory
+
+# Font zoom controls
+[[keyboard.bindings]]
+key = "Equals"
+mods = "Alt"
+action = "IncreaseFontSize"
+
+[[keyboard.bindings]]
+key = "Minus"
+mods = "Alt"
+action = "DecreaseFontSize"
+
+[[keyboard.bindings]]
+key = "Key0"
+mods = "Alt"
+action = "ResetFontSize"
+
+# Keyboard-only selection & scrolling (press Space to select, 'y' to copy, Esc/Alt+Space to exit)
+[[keyboard.bindings]]
+key = "Space"
+mods = "Alt"
+action = "ToggleViMode"
+
+# 8. Moonfly Terminal Color Scheme
+[colors.primary]
+background = "#080808"
+foreground = "#bdbdbd"
+
+[colors.cursor]
+text = "#080808"
+cursor = "#9e9e9e"
+
+[colors.selection]
+text = "#8cc85f"
+background = "#323437"
+
+[colors.normal]
+black   = "#323437"
+red     = "#ff5d5d"
+green   = "#8cc85f"
+yellow  = "#e3c78a"
+blue    = "#80a0ff"
+magenta = "#cf87e8"
+cyan    = "#79dac8"
+white   = "#c6c6c6"
+
+[colors.bright]
+black   = "#949494"
+red     = "#ff5189"
+green   = "#36c692"
+yellow  = "#c2c292"
+blue    = "#74b2ff"
+magenta = "#ae81ff"
+cyan    = "#85dc85"
+white   = "#e4e4e4"
+
