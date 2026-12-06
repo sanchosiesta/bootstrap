@@ -32,8 +32,12 @@ family = "JuliaMonoSiesta"
 style = "SemiBold"
 
 [font.italic]
-family = "JuliaMono"
+family = "JuliaMonoSiesta"
 style = "Italic"
+
+[font.bold_italic]
+family = "JuliaMonoSiesta"
+style = "SemiBold Italic"
 
 # 5. Cursor Appearance
 [cursor]
@@ -118,4 +122,5 @@ blue    = "#74b2ff"
 magenta = "#ae81ff"
 cyan    = "#85dc85"
 white   = "#e4e4e4"
+
 
